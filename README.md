@@ -401,17 +401,6 @@ The app opens at `http://localhost:5173`.
 
 ---
 
-## Roadmap
-
-- [ ] Collaborative stdin synchronization
-- [ ] Room ownership and permissions
-- [ ] Syntax theme customization
-- [ ] Execution history
-- [ ] Support for additional languages (Java, Go)
-- [ ] Production deployment
-
----
-
 ## Motivation
 
 This project was built to explore real-time collaborative systems, WebSockets, Docker sandboxing, and distributed state synchronization. The goal was to create a lightweight coding platform inspired by collaborative editors such as Replit and Google Docs while maintaining secure multi-language code execution.
